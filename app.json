@@ -1,0 +1,27 @@
+{
+  "expo": {
+    "name": "Baymax Companion",
+    "slug": "baymax-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#F5F5F5"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.baymax.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#F5F5F5"
+      },
+      "package": "com.baymax.app"
+    }
+  }
+}
+
